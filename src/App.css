@@ -1,0 +1,47 @@
+:root { --purple: #35178F; --coral: #C2410C; --bg: #FDF8FF; --tint: #F7F2FC; --text: #1C1B22; --muted: #484552; --line: #C9C4D5; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Radio Canada Big', sans-serif; background: var(--bg); color: var(--text); }
+body:has(.modal.d-block) { overflow: hidden; }
+section[id] { scroll-margin-top: 66px; }
+h1, h2, h3, .brand { font-family: 'Wix Madefor Display', sans-serif; font-weight: 700; }
+h3 { font-size: 1.25rem; }
+.display-title { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 800; }
+.section { padding: clamp(3rem, 7vw, 5rem) 0; }
+.tinted { background: var(--tint); }
+.section-heading { margin-bottom: 2.5rem; }
+.narrow { max-width: 760px; }
+.narrow-wide { max-width: 1000px; }
+.brand { color: var(--purple); font-size: 1.25rem; }
+.text-purple { color: var(--purple); }
+.text-muted-dark { color: var(--muted); }
+.box { background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 1px 3px rgba(53, 23, 143, .06); }
+.panel { background: var(--tint); }
+.lift { transition: box-shadow .2s; }
+.lift:hover { box-shadow: 0 8px 20px rgba(53, 23, 143, .14); }
+.photo, .card-photo { width: 100%; object-fit: cover; display: block; }
+.photo { border-radius: 16px; }
+.ratio-wide { aspect-ratio: 16 / 9; }
+.ratio-standard { aspect-ratio: 4 / 3; }
+.thumb { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; }
+.btn { border-radius: 50rem; font-weight: 600; }
+.btn-purple, .btn-coral { --bs-btn-color: #fff; --bs-btn-hover-color: #fff; --bs-btn-active-color: #fff; }
+.btn-purple { --bs-btn-bg: var(--purple); --bs-btn-hover-bg: #4C35A6; --bs-btn-active-bg: #4C35A6; }
+.btn-coral { --bs-btn-bg: var(--coral); --bs-btn-hover-bg: #9A3412; --bs-btn-active-bg: #9A3412; }
+.btn-outline-purple { --bs-btn-color: var(--purple); --bs-btn-border-color: var(--line); --bs-btn-hover-bg: var(--tint); --bs-btn-hover-color: var(--purple); --bs-btn-active-color: var(--purple); }
+.icon-box { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: var(--tint); color: var(--purple); flex-shrink: 0; }
+.icon-box.filled { background: var(--purple); color: #fff; width: 36px; height: 36px; }
+.icon-box.small-box { width: 32px; height: 32px; }
+.tag { display: inline-block; font-size: .75rem; font-weight: 600; padding: .2rem .65rem; border-radius: 50rem; }
+.cat-technology { background: #EDE9FE; color: #35178F; }
+.cat-business { background: #FFEDE6; color: #9A3412; }
+.cat-education { background: #E0F2FE; color: #075985; }
+.cat-creative { background: #FCE7F3; color: #9D174D; }
+.bookmark { border: 0; background: none; color: var(--purple); font-size: 1.25rem; padding: .25rem; }
+.price { font-family: 'Source Code Pro', monospace; font-weight: 600; color: var(--coral); }
+.count { display: inline-block; min-width: 1.75rem; text-align: center; background: var(--coral); color: #fff; border-radius: 50rem; font-size: .9rem; }
+.modal-x { position: absolute; top: 12px; right: 12px; z-index: 2; background-color: #fff; border-radius: 50%; padding: .7rem; opacity: 1; }
+.ticket-head { background: var(--purple); }
+.ticket-cut { border-top-style: dashed !important; }
+.footer { background: #312F37; color: #F4EFF9; }
+.footer h3 { font-size: 1rem; }
+.footer a { color: inherit; }
